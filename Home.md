@@ -1,1 +1,1 @@
- * [Notes on Heroku](Heroku)
+ * [Hosting on Heroku](Heroku)
